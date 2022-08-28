@@ -10,3 +10,5 @@
 ### Setting the default editor
 *(You should ensure that your editor is added to your PATH)*
 - `git config --global core.editor "<PATH> --wait"`
+### Setting end-of-line handling
+If on `macOS` or `Linux`, `core.autocrlf` should be set to `input`. If on windows, this should be set to `true`.

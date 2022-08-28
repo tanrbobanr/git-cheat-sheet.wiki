@@ -1,9 +1,12 @@
 ## Setting Levels
-1. `System` - applies to all users of the current computer
-2. `Global` - applies to all repositories of the current user
-3. `Local` - applies to only the current repository
+- `System` - applies to all users of the current computer
+- `Global` - applies to all repositories of the current user
+- `Local` - applies to only the current repository
 
 ## Important Settings
 ### Defining the current user
-1. `git config --global user.name "<your_github_username>"`
-2. `git config --global user.email name@domain.topleveldomain`
+- `git config --global user.name "<your_github_username>"`
+- `git config --global user.email name@domain.topleveldomain`
+### Setting the default editor
+*(You should ensure that your editor is added to your PATH)*
+- `git config --global core.editor "<PATH> --wait"`
